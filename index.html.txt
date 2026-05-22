@@ -1,0 +1,1692 @@
+ 
+© 2025 Green Risk Education. All rights reserved   1  
+GARP SCR 
+2026 EXAM 
+ 
+KEY CONCEPTS 
+ 
+ 
+PREPARED FOR THE 2026 EXAM 
+ 
+GREEN RISK EDUCATION LIMITED  
+(AN APPROVED EXAM PREP PROVIDER LISTED ON THE GARP WEBSITE) 
+ 
+ 
+ 
+  
+ 
+© 2025 Green Risk Education. All rights reserved   2  
+  GREEN RISK EDUCATION 
+AUTHORISED GARP SCR EXAM PREP PROVIDER  
+Welcome to Green Risk Education , your trusted partner in preparing for the GARP 
+Sustainability and Climate Risk (SCR) Exam . As an authorised exam prep 
+provider, we specialise in delivering high-quality learning support through:  
+ Comprehensive lectures  covering every learning objective in the exam, 
+ Official and expert-written mock exams  that replicate the style and 
+difficulty of the real exam, and 
+ Concise study notes  designed to make complex material accessible and 
+exam-ready. 
+This complimentary set of Summary Concept Notes  has been developed to give 
+you a clear, concept-focused foundation. It condenses key ideas from the SCR 
+curriculum into around 60 pages , helping you understand the essential 
+frameworks, definitions, and themes that underpin the exam. 
+When you enrol with Green Risk Education, you will gain access to the full 100-
+page Study Notes , which are significantly more comprehensive and ‘pass the 
+exam’ focused. They will be: 
+ Structured around the official GARP learning syllabus  for precise 
+alignment with exam content, 
+ Expanded with detailed factbases  to deepen your understanding of each 
+topic, and 
+ Designed as an indispensable revision tool  to reinforce lectures and 
+practice exams. 
+Together, these resources form a complete system to support your SCR journey 
+and ensure you are thoroughly prepared for exam day. 
+For more information, visit: www.greenriskeducation.com   
+© 2025 Green Risk Education. All rights reserved   3 WITH THE COMPLETE PREP 
+PACKAGE, YOU WILL GET: 
+When you enrol with Green Risk Education , you’ll gain access to a comprehensive 
+suite of study tools designed to cover the SCR syllabus with clarity, efficiency, and 
+exam alignment: 
+ 100+ Bite-Sized Video Lectures  
+ 2–6 minutes each, covering every core concept 
+in the SCR curriculum. 
+ Expected total completion time: ~10 hours. 
+ Learn at your own pace with focused, easy-to-
+digest lessons.  
+ Full 100-Page Study Notes 
+ Dense, fact-based content, broken down by 
+official GARP learning objectives. 
+ Designed as an indispensable reference 
+alongside the textbook. 
+ A perfect companion to lectures and practice 
+questions.  
+ Practice & Mock Exams 
+ Official GARP SCR Practice Exam for authentic 
+question exposure. 
+ 4 full-length Mock Exams written to GARP 
+standards — practice under exam conditions 
+and benchmark your readiness. 
+With Green Risk Education , you’ll have all the resources you need to approach 
+exam day with confidence — structured, comprehensive, and aligned with the 
+official SCR syllabus. 
+ 
+© 2025 Green Risk Education. All rights reserved   4  
+TABLE OF 
+CONTENTS  CHAPTER 1…………………………7  
+CHAPTER 2……………………....13  
+CHAPTER 3.……………………...19 
+CHAPTER 4……………………….28 
+CHAPTER 5.……………………….34 
+CHAPTER 6.……………………….40 
+CHAPTER 7.……………………….45 
+CHAPTER 8.……………………….50 
+CHAPTER 9.……………………….55 
+CHAPTER 10.……………….…….59 
+ 
+GREEN RISK 
+EDUCATION  
+  
+© 2025 Green Risk Education. All rights reserved   5  
+ 
+KEY TOPICS AND WEIGHTING 
+Chapter Questions  Weighting 
+1 Foundations of Climate Change: What is Climate Change? 8 – 12 9 – 13% 
+2 Sustainability 8 – 12 9 – 13% 
+3 Climate Change Risk 8 – 12 9 – 13% 
+4 Sustainability and Climate Policy, Culture, and 
+Governance 8 – 12 9 – 13% 
+5 Green and Sustainable Finance: Markets and Instruments 8 – 12 9 – 13% 
+6 Climate Risk Measurement and Management 12 – 18 13 – 20% 
+7 Climate Models and Scenario Analysis 8 – 12 9 – 13% 
+8 Net Zero 4 – 6 4 – 7% 
+9 Climate and Nature Risk Assessment * 4 – 6 4 – 7% 
+10 Transition Planning and Carbon Reporting * 4 – 6 4 – 7% 
+ 
+   
+© 2025 Green Risk Education. All rights reserved   6 
+BRIEF SUMMARY NOTES 
+This summary note pack is designed to provide a concise overview of 
+the key concepts and principles required for the GARP SCR Exam. It 
+offers a high-level summary  to help you digest the material and 
+reinforce your understanding of the readings. 
+ 
+Disclaimer: 
+This document is a summary of the core concepts from the GARP SCR 
+Exam materials . It is not intended to replace the original textbook, 
+which contains more detailed explanations, case studies, and 
+examples. Use this summary as a supplementary tool to enhance your 
+comprehension of the key topics and to support your study process. 
+Like all summary packs, it is a condensed version and should be used in 
+conjunction with the full study resources.   
+  
+© 2025 Green Risk Education. All rights reserved   7 CHAPTER 1: CLIMATE CHANGE  
+ 
+1.1 Definition of Climate Change 
+Climate Change  refers to significant changes in global or regional climate patterns, 
+particularly from the mid-20th century onward due to human activities. It manifests in 
+alterations to weather patterns, temperatures, and global processes like sea level rise 
+and ecosystem shifts. 
+ Difference Between Weather and Climate : 
+o Weather : Short-term atmospheric conditions observed on a daily basis 
+(e.g., temperature, rainfall, cloud cover). 
+o Climate: Long-term averages or patterns of weather observed over 
+decades to centuries (e.g., average temperature for a region over 30 years). 
+ 
+1.2 Modern Climate Change Trends 
+Global Temperature : 
+ The global temperature has increased by approximately 1.1°C in the past 150 
+years. 
+ This rise has been attributed to human-caused emissions of greenhouse gases 
+(GHGs) like carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O). 
+ Key Observations : 
+o Surface Thermometer Data : Temperature increase observed across land 
+and ocean surfaces. 
+o Satellite Data : Global temperature rise from satellite observations is 
+aligned with surface data. 
+o Arctic Sea Ice : Significant decline in Arctic sea ice, leading to a reduction 
+in its extent by approximately 40% over the past 40 years. 
+o Ocean Heat Content : Increase in ocean heat content, particularly in the 
+top 700m of the oceans, absorbing more than 90% of the additional heat.  
+© 2025 Green Risk Education. All rights reserved   8 o Sea Level Rise : Global mean sea levels have risen by approximately 20 cm 
+over the past century due to thermal expansion of oceans and melting ice 
+caps. 
+ 
+1.3 Earth's Climate History 
+Climate Evolution :  
+ Over the last 50 million years , Earth's climate has been cooling from a warmer 
+state. The planet has gone through several ice ages and warmer interglacial 
+periods. 
+ Over the past 410,000 years , the Earth has cycled between cold ice ages  and 
+warmer interglacial . The glacial-interglacial cycles typically span about 100,000 
+years. 
+ Proxies for Climate Data : 
+o Tree Rings : Used to determine annual variations in climate by measuring 
+ring thickness. Wider rings indicate warmer, wetter conditions. 
+o Corals: The composition of coral skeletons reveals climate conditions in 
+oceans over centuries. 
+o Speleothems : Caves' stalagmites/stalactites reveal long-term changes in 
+precipitation and temperature. 
+o Ice Cores : Ice cores from Greenland and Antarctica contain trapped air 
+bubbles, which allow the study of historical atmospheric CO2 levels and 
+temperatures. 
+o Ocean Sediment Cores : Sediments at the ocean floor contain pollen and 
+microscopic organisms, which indicate past ocean temperatures and 
+climatic conditions. 
+ 
+1.4 Earth's Energy Balance and the Greenhouse Effect 
+Energy Balance : The Earth’s climate is driven by energy from the Sun. The balance 
+between incoming solar radiation and outgoing heat determines Earth's temperature.  
+© 2025 Green Risk Education. All rights reserved   9  Incoming Solar Radiation : The Sun emits about 340 watts per square meter  of 
+energy. 
+ Reflection : Approximately 30% of the Sun's energy is reflected by clouds, 
+aerosols, and Earth's surface, while the rest is absorbed. 
+ Outgoing Longwave Radiation : The Earth emits energy in the form of infrared 
+radiation, balancing incoming solar energy to maintain a steady temperature. 
+Greenhouse Effect : 
+ Greenhouse gases (GHGs) trap heat within the Earth’s atmosphere, warming the 
+planet. This natural effect is necessary for life, as it maintains a temperature 
+conducive to human existence.   
+ Key Greenhouse Gases : 
+o Water Vapor : The most abundant GHG but regulated by the water cycle. 
+o CO2 (Carbon Dioxide) : The most significant human-contributed GHG, 
+primarily from burning fossil fuels and deforestation. 
+o Methane (CH4) : Emitted by livestock, agriculture, and the energy sector, 
+with 25 times the heat-trapping ability of CO2 over 100 years. 
+o Nitrous Oxide (N2O) : Released from agricultural activities and fossil fuel 
+combustion, with a warming potential 300 times greater than CO2. 
+o Halocarbons : Human-made compounds like refrigerants that have a 
+much higher warming potential but lower concentrations. 
+ Enhanced Greenhouse Effect : Human activities, such as burning fossil fuels, 
+deforestation, and industrial processes, increase the concentration of these 
+GHGs, amplifying the natural greenhouse effect and causing global warming. 
+ 
+1.5 Radiative Forcing 
+Radiative Forcing : Refers to the change in Earth's energy balance caused by external 
+factors like changes in GHG concentrations or volcanic activity. 
+ Positive Radiative Forcing : Leads to warming of the climate system (e.g., 
+increase in CO2 or methane).  
+© 2025 Green Risk Education. All rights reserved   10  Negative Radiative Forcing : Leads to cooling (e.g., aerosols from volcanic 
+eruptions that reflect sunlight back into space). 
+ The concept is crucial for understanding how small changes in GHG levels can 
+significantly alter global temperatures. 
+ 
+1.6 The Primary Greenhouse Gases 
+Carbon Dioxide (CO2) : 
+ The most significant GHG, contributing around 65% to global warming. 
+ Released from fossil fuel combustion, cement production, and deforestation. 
+ Long atmospheric lifetime (~500 years), meaning it stays in the atmosphere for 
+centuries, contributing to long-term climate change. 
+Methane (CH4) : 
+ Has a much higher Global Warming Potential (GWP)  than CO2 (28 times more 
+potent over a 100-year period). 
+ Main sources include agriculture (livestock), landfills, and natural gas production. 
+Nitrous Oxide (N2O) : 
+ A potent GHG with a GWP of 265 times  that of CO2, emitted from fertilizers and 
+industrial activities. 
+Aerosols : 
+ Particles suspended in the atmosphere that have a cooling effect . They can influence 
+cloud formation and reflect sunlight away from Earth, mitigating some warming. 
+ Sulfate Aerosols  from industrial processes and Black Carbon  from incomplete 
+combustion are notable examples. 
+ 
+1.7 Human and Non-Human Causes of Climate Change 
+Natural Climate Variability : 
+ Includes volcanic activity, solar radiation variations, and natural climate cycles.  
+© 2025 Green Risk Education. All rights reserved   11  These factors can influence climate but are not the primary drivers of recent 
+global warming. 
+Anthropogenic (Human-Caused) Climate Change : 
+ The rapid increase in GHG emissions  due to human activities is the dominant 
+cause of recent global warming. 
+ The Keeling Curve  (since 1958) shows an unmistakable increase in atmospheric 
+CO2 levels, directly correlating with industrialization and fossil fuel use. 
+ The IPCC Sixth Assessment Report  (2021) concluded that human activities are 
+unequivocally  responsible for the warming of the atmosphere, oceans, and land. 
+ 
+1.8 Distribution and Impact of Climate Change 
+Geographical Distribution of Climate Impacts : 
+ Climate impacts, such as temperature rise, sea-level rise, and extreme weather 
+events, are unevenly distributed across the globe. 
+ Developing regions, especially coastal and low-lying areas, are more vulnerable 
+to the impacts of climate change (e.g., small island states). 
+Socioeconomic Impact : 
+ Climate change exacerbates existing social inequalities , disproportionately 
+affecting vulnerable populations (e.g., the poor, elderly, indigenous 
+communities). 
+ Increased frequency of extreme weather events, like floods, heatwaves, and 
+hurricanes, disrupts agriculture, infrastructure, and livelihoods. 
+ 
+1.9 Climate Change Adaptation and Maladaptation 
+Adaptation : 
+ Adaptation refers to making changes to minimize the negative effects of climate 
+change. 
+ Examples: Flood defenses , agriculture innovations , water management 
+systems.  
+© 2025 Green Risk Education. All rights reserved   12  Goal: Increase resilience  to climate impacts and reduce vulnerability. 
+ 
+Maladaptation : 
+ Refers to actions that may reduce short-term vulnerabilities but increase long-
+term risks. 
+ Examples: Coastal protection  that pushes water elsewhere, increased 
+deforestation  to make space for human infrastructure. 
+ Maladaptation often exacerbates environmental and social inequalities. 
+ 
+1.10 Climate Change and Policy Response 
+International Climate Agreements : 
+ Key agreements include the Kyoto Protocol  (1997), Paris Agreement  (2015), and 
+Copenhagen Accord  (2009), with varied levels of success in emissions 
+reductions. 
+ The Paris Agreement  aims to keep global warming well below 2°C and pursue 
+efforts to limit it to 1.5°C, with each country submitting Nationally Determined 
+Contributions (NDCs). 
+   
+© 2025 Green Risk Education. All rights reserved   13 CHAPTER 2: SUSTAINABILITY 
+ 
+2.1 Defining Sustainability 
+Sustainability  refers to meeting the needs of the present without compromising the 
+ability of future generations to meet their own needs. It encompasses three main pillars: 
+Environmental , Social, and Economic  sustainability. 
+ Environmental Sustainability : Focuses on the long-term health of natural 
+resources and ecosystems. This includes the responsible use of natural resources, 
+preservation of biodiversity, and reducing pollution and carbon emissions. 
+ Social Sustainability : Ensures that social systems provide for human needs such 
+as health, education, security, and equality. It includes reducing poverty, 
+promoting equity, and ensuring that all individuals have access to basic services 
+and opportunities. 
+ Economic Sustainability : Involves creating economic systems that allow for the 
+sustained growth and well-being of societies, including poverty reduction, fair 
+wealth distribution, and efficient resource use. 
+ 
+2.2 The Triple Bottom Line (TBL) 
+The Triple Bottom Line  (TBL) is a framework for evaluating a company's impact on 
+sustainability. It focuses on three key areas: 
+ People (Social Sustainability): The impact on people, including employee 
+welfare, community development, and social equity. 
+ Planet (Environmental Sustainability): The environmental footprint of a 
+company’s operations, including resource use, waste management, and carbon 
+emissions. 
+ Profit (Economic Sustainability): The economic impact, ensuring that the 
+business is financially viable and contributes to economic growth while being 
+mindful of the social and environmental impacts. 
+ 
+2.3 Environmental, Social, and Governance (ESG)  
+© 2025 Green Risk Education. All rights reserved   14 ESG Criteria  are used by investors to evaluate companies based on their 
+environmental, social, and governance practices. These factors help investors assess the 
+risks and opportunities associated with corporate behavior. 
+ Environmental : Assessing how companies manage natural resources, reduce 
+carbon footprints, and address climate change. 
+ Social: Examining how companies manage relationships with employees, 
+suppliers, customers, and the communities where they operate. 
+ Governance : Focusing on leadership, business ethics, executive compensation, 
+and shareholder rights. 
+Corporate Responsibility : Refers to the obligations of companies to contribute 
+positively to society and the environment. Companies practicing corporate 
+responsibility engage in initiatives like Corporate Social Responsibility  (CSR), which 
+can include actions like reducing waste, improving working conditions, or supporting 
+local communities. 
+ 
+2.4 Sustainable Development 
+Sustainable Development  is a global agenda introduced in 1987 by the Brundtland 
+Commission . It emphasizes the need to integrate environmental, social, and economic 
+concerns into development policies to ensure future generations inherit a viable planet. 
+ The 2030 Agenda for Sustainable Development  is a comprehensive framework 
+with 17 Sustainable Development Goals (SDGs)  that seek to address the global 
+challenges related to poverty, inequality, climate change, environmental 
+degradation, peace, and justice. 
+ 
+2.5 The United Nations Sustainable Development Goals (SDGs) 
+The SDGs provide a universal call to action to end poverty, protect the planet, and 
+ensure prosperity for all by 2030. The SDGs are interconnected and offer a roadmap for 
+achieving global sustainability. 
+ Key SDGs  include: 
+o Goal 13: Climate Action, which encourages urgent action to combat 
+climate change and its impacts.  
+© 2025 Green Risk Education. All rights reserved   15 o Goal 6: Clean Water and Sanitation, promoting access to clean water for 
+all. 
+o Goal 7: Affordable and Clean Energy, ensuring universal access to 
+modern energy services. 
+o Goal 1: No Poverty, aiming to eradicate extreme poverty for all people 
+everywhere. 
+ The SDGs are not legally binding but are used as a framework for governments, 
+businesses, and other stakeholders to align their policies and actions with 
+sustainability objectives. 
+ 
+2.6 Corporate Sustainability and Reporting 
+Sustainability Reporting  involves disclosing an organization’s economic, 
+environmental, and social performance. This helps stakeholders (investors, customers, 
+employees, etc.) assess how well a company is performing in terms of sustainability. 
+ Global Reporting Initiative (GRI) : Provides global standards for reporting on 
+sustainability, covering issues such as energy, waste, labor practices, and 
+governance. 
+ Sustainability Accounting Standards Board (SASB) : Offers sector-specific 
+standards for sustainability reporting, enabling investors to compare companies 
+within industries based on material sustainability issues. 
+ Taskforce on Climate-related Financial Disclosures (TCFD) : Provides 
+recommendations on the disclosure of climate-related financial risks to help 
+investors make informed decisions about climate change-related risks and 
+opportunities. 
+ 
+2.7 Ecosystem Services and Natural Capital 
+Ecosystem Services  refer to the benefits that humans receive from ecosystems, such as 
+pollination, clean water, soil fertility, and climate regulation. 
+ Categories of Ecosystem Services  include: 
+o Provisioning Services : Tangible products like food, water, timber, and 
+medicinal plants.  
+© 2025 Green Risk Education. All rights reserved   16 o Regulating Services : Climate regulation, flood control, and air 
+purification.  
+o Cultural Services : Recreational, aesthetic, and spiritual benefits derived 
+from nature. 
+o Supporting Services : Essential processes such as nutrient cycling, soil 
+formation, and photosynthesis. 
+Natural Capital  refers to the world's stocks of natural resources (forests, oceans, 
+minerals, etc.) that provide ecosystem services. Treating natural resources as capital 
+ensures that their depletion is minimized and they are maintained for future 
+generations. 
+ 
+2.8 Greenwashing and Corporate Sustainability 
+Greenwashing  is the practice of companies misleading consumers about their 
+environmental efforts to appear more sustainable than they are. 
+ Types of Greenwashing : 
+o Decoupling : Claiming to meet sustainability standards without making 
+substantial changes. 
+o Attention Deflection : Focus on minor green actions to distract from more 
+significant environmental harm. 
+ To combat greenwashing, companies need to provide transparent and verifiable 
+reports on their sustainability practices and investments. 
+ 
+2.9 Life Cycle Assessment (LCA) 
+Life Cycle Assessment (LCA)  is a tool for assessing the environmental impacts 
+associated with all stages of a product's life, from raw material extraction through 
+production, use, and disposal. 
+ LCA Stages : 
+o Goal and Scope Definition : Determining the purpose of the assessment 
+and the boundaries of the product system.  
+© 2025 Green Risk Education. All rights reserved   17 o Inventory Analysis : Gathering data on the inputs and outputs of the 
+product system. 
+o Impact Assessment : Evaluating the environmental impacts associated 
+with the product system. 
+o Interpretation : Analyzing results to provide recommendations for 
+improvement. 
+ LCA helps companies reduce their carbon footprints, optimize resource usage, 
+and compare environmental impacts between competing products. 
+ 
+2.10 Corporate Sustainability and Investment Policies 
+Private-Sector Sustainability Policies : 
+ Increasingly, companies are aligning their business practices with sustainability 
+goals. Policies include green finance  (investing in renewable energy), ethical 
+sourcing , and corporate sustainability  (aligning operations with SDG targets). 
+ Private Financial Institutions : These institutions are incorporating ESG factors 
+into investment decisions and adopting green investment policies that fund 
+sustainable businesses and technologies. 
+Public Policy for Green Finance : 
+ Governments have an essential role in driving the adoption of green finance 
+through regulatory frameworks and incentives. 
+ Examples include green taxonomies , green bonds , and sustainability-focused 
+financial regulations  that guide companies and financial institutions toward 
+sustainable investments. 
+ 
+2.11 Green Taxonomies and Their Challenges 
+Green Taxonomies  are lists or frameworks that define which activities can be 
+considered environmentally sustainable. 
+ Purpose: They guide investment decisions, help prevent greenwashing , and 
+ensure consistency in the classification of environmentally sustainable activities. 
+ Challenges :  
+© 2025 Green Risk Education. All rights reserved   18 o Defining consistent criteria across sectors and industries. 
+o Political lobbying and influence can compromise the quality of green 
+taxonomies. 
+o Financial risks if taxonomies lead to inflated asset valuations or 
+misaligned investments. 
+ 
+2.12 Sustainability in Corporate Governance 
+Governance for Sustainability : Effective governance structures are necessary to 
+implement and monitor sustainability strategies. 
+ Board Oversight : The board of directors should oversee the company’s 
+sustainability efforts, ensuring that the company integrates environmental and 
+social considerations into its strategy. 
+ Transparency and Accountability : Sustainability efforts must be transparent, 
+with companies being accountable for their actions and performance toward 
+achieving sustainability goals. 
+   
+© 2025 Green Risk Education. All rights reserved   19 CHAPTER 3: CLIMATE CHANGE RISK 
+ 
+3.1 Defining Climate Change Risk 
+Climate Change Risk  refers to the financial and non-financial risks associated with the 
+physical impacts of climate change and the transition to a low-carbon economy. 
+ It can manifest in two main forms: 
+o Physical Risks : Direct impacts from climate change, including extreme 
+weather events, rising sea levels, and temperature changes. 
+o Transition Risks : Risks arising from the shift towards a low-carbon 
+economy, including regulatory changes, technological advancements, and 
+market adjustments. 
+ 
+3.2 Physical Risks and Their Impact  
+Physical risks are those that directly arise from climate change, impacting businesses, 
+infrastructure, and natural ecosystems. These can be further classified into acute risks 
+(sudden, extreme events) and chronic risks (long-term, gradual changes). 
+Acute Physical Risks: 
+ Definition: Acute physical risks refer to extreme weather events or climate 
+phenomena that occur suddenly or in a short period of time. These events are 
+often unpredictable and can have immediate, destructive consequences on assets, 
+supply chains, and human lives. 
+ Examples of Acute Risks: 
+1. Storms and Hurricanes: 
+ These events can cause widespread destruction to infrastructure 
+(e.g., power grids, roads, factories) and disrupt local economies. 
+ Increased intensity and frequency of hurricanes have been linked to 
+higher ocean temperatures, leading to more powerful storms that 
+can lead to floods, landslides, and power outages.  
+© 2025 Green Risk Education. All rights reserved   20  Example: Hurricane Katrina (2005) and Hurricane Sandy (2012) 
+caused billions in damages, highlighting the impact on business 
+continuity. 
+2. Flooding: 
+ Heavy rainfall and rising sea levels contribute to increased flood 
+risks, especially in low-lying coastal areas and floodplains. Flash 
+floods can wash away infrastructure and disrupt economic 
+activities. 
+ Example: The 2010 Pakistan floods displaced millions and 
+destroyed agricultural lands, leading to long-term economic losses. 
+3. Wildfires: 
+ Wildfires, often exacerbated by drought conditions and rising 
+temperatures, can rapidly spread across vast areas, threatening 
+human settlements and businesses, particularly in regions with 
+large dry forests or grasslands. 
+ Example: The California wildfires in 2017 and 2018 led to massive 
+losses in property, life, and agriculture. 
+4. Heatwaves: 
+ Heatwaves, or prolonged periods of excessive heat, can lead to heat 
+stress, health crises, and lower productivity, particularly in outdoor 
+industries such as agriculture, construction, and tourism. 
+ Example: The European heatwave of 2003 caused tens of thousands 
+of deaths, with severe impacts on agriculture and energy demands. 
+Chronic Physical Risks: 
+ Definition: Chronic physical risks refer to gradual changes in climate conditions 
+that accumulate over time. These risks tend to have long-term impacts that, 
+while less sudden, can result in profound and irreversible consequences for 
+ecosystems and industries. 
+ Examples of Chronic Risks: 
+1. Rising Average Temperatures:  
+© 2025 Green Risk Education. All rights reserved   21  Long-term increases in global and regional temperatures affect 
+ecosystems, agricultural yields, and human health. For example, 
+rising temperatures can lead to water shortages, crop failures, and 
+increased energy demands (especially for cooling). 
+ Example: Warmer climates have shifted growing seasons for 
+certain crops, reducing yields in regions traditionally reliant on 
+rain-fed agriculture, like parts of Sub-Saharan Africa and Southeast 
+Asia. 
+2. Sea-Level Rise: 
+ Melting glaciers and the thermal expansion of seawater contribute 
+to rising sea levels, which threaten coastal cities, infrastructure, and 
+ecosystems. 
+ Example: The Maldives, many Pacific islands, and coastal cities 
+such as Miami, New York, and Jakarta are facing existential threats 
+from rising sea levels, leading to relocation plans and the need for 
+massive investments in coastal defenses. 
+3. Changes in Precipitation Patterns: 
+ Long-term changes in precipitation patterns lead to more severe 
+floods and droughts, impacting water availability, agriculture, and 
+energy production. 
+ Example: Australia’s ongoing droughts and floods are negatively 
+impacting agricultural sectors and forcing urban water systems to 
+innovate. 
+4. Ocean Acidification: 
+ Increased CO2 in the atmosphere is absorbed by oceans, causing a 
+drop in pH and threatening marine ecosystems, fisheries, and 
+industries reliant on marine resources. 
+ Example: Coral reefs, which are vital for marine biodiversity and 
+tourism industries, are under threat from ocean acidification and 
+bleaching due to warming and acidification. 
+ 
+  
+© 2025 Green Risk Education. All rights reserved   22 3.3 Transition Risks and Their Impact 
+Transition risks stem from the structural changes necessary to shift from a carbon-
+intensive economy to a low-carbon, sustainable one. These risks arise from regulatory 
+changes, technological innovation, shifts in consumer preferences, and societal pressures 
+to address climate change.   
+Regulatory Risks: 
+ Definition: These risks arise from new laws, regulations, or policies aimed at 
+reducing greenhouse gas emissions and encouraging climate adaptation. 
+ Examples of Regulatory Risks: 
+1. Carbon Pricing: 
+ Carbon taxes and emissions trading systems (cap-and-trade) put a 
+price on carbon emissions, raising operational costs for companies 
+reliant on fossil fuels and high-emission practices. 
+ Example: The European Union's Emissions Trading System (ETS) 
+has created financial pressure for industries like coal power, which 
+are incentivized to adopt cleaner energy sources or face rising costs. 
+2. Emissions Standards and Regulations: 
+ Governments may set stringent emissions limits or establish 
+specific carbon intensity targets, forcing companies to reduce their 
+emissions or face penalties. 
+ Example: The Paris Agreement has set international emission 
+reduction targets, and countries are legislating measures to meet 
+these goals, including banning high-emission vehicles and 
+requiring energy-efficient construction. 
+3. Green Disclosure Requirements: 
+ Mandatory climate-related disclosures, like those recommended by 
+the Taskforce on Climate-related Financial Disclosures (TCFD), can 
+create challenges for companies that are not prepared to measure 
+and report their climate-related risks. 
+Market Risks:  
+© 2025 Green Risk Education. All rights reserved   23  Definition: These risks arise from changing consumer preferences, investor 
+attitudes, and market dynamics as the world shifts to low-carbon and sustainable 
+products and services. 
+ Examples of Market Risks: 
+1. Shifting Consumer Preferences: 
+ As consumers become more environmentally conscious, there is a 
+growing demand for sustainable, low-carbon products. 
+ Example: The automobile industry faces growing demand for 
+electric vehicles (EVs) and clean energy technologies, creating risks 
+for traditional automakers that rely heavily on internal combustion 
+engine vehicles. 
+2. Capital Shifts: 
+ Investors are increasingly divesting from high-carbon industries 
+and prioritizing companies that promote sustainability and climate 
+action. 
+ Example: The rise of green bonds, where investors allocate capital 
+specifically to low-carbon projects, has led to increased pressure on 
+fossil fuel companies to improve their environmental performance. 
+3. Supply Chain Adjustments: 
+ Companies must transition their supply chains to more sustainable 
+practices, which may include sourcing raw materials from 
+sustainable suppliers, reducing waste, and minimizing emissions. 
+ Example: Companies in the fashion industry are facing increased 
+scrutiny on supply chain sustainability, with fast fashion brands 
+pressured to adopt circular economy models. 
+Technological Risks: 
+ Definition: These risks are driven by the rapid development and adoption of new 
+technologies that can render existing practices, products, and industries obsolete. 
+ Examples of Technological Risks: 
+1. Renewable Energy Technologies:  
+© 2025 Green Risk Education. All rights reserved   24  The development of cheaper, more efficient renewable energy 
+technologies such as solar, wind, and energy storage systems poses 
+risks for companies invested in fossil fuel-based energy. 
+ Example: Traditional coal-fired power plants are becoming 
+economically uncompetitive as renewable energy technologies 
+become cheaper and more efficient. 
+2. Electric Vehicles (EVs):   
+ The global push toward electric vehicles threatens traditional 
+automotive manufacturers that rely on internal combustion engine 
+vehicles. 
+ Example: Legacy automotive companies face pressure to transition 
+to EV production to avoid obsolescence and capture market share 
+from companies like Tesla, which are already ahead in the EV race. 
+3. Carbon Capture and Storage (CCS): 
+ New technologies that enable carbon capture and storage could 
+alter the landscape for emissions reduction. However, these 
+technologies are still under development and could disrupt 
+industries reliant on traditional emissions practices. 
+ 
+3.4 Interactions Between Hazards, Exposure, and Vulnerability 
+ Hazards refer to the physical risks arising from climate change (e.g., extreme 
+weather events, long-term temperature rise). 
+ Exposure is the extent to which a business, asset, or region is in the path of a 
+hazard (e.g., a factory located in a flood zone). 
+ Vulnerability refers to the susceptibility of an asset, company, or community to 
+suffer harm when exposed to a hazard, based on factors like preparedness, 
+resilience, and adaptability. 
+Example: 
+ A company located in a coastal area is exposed to rising sea levels (a chronic 
+physical risk). The company’s vulnerability would depend on the quality of its  
+© 2025 Green Risk Education. All rights reserved   25 flood defenses, emergency preparedness, and the sensitivity of its operations to 
+supply chain disruptions caused by flooding. 
+ 
+3.5 Assessing and Measuring Climate Risk 
+Risk Assessment Frameworks : 
+ Companies need to assess both physical and transition risks to understand how 
+climate change may affect their operations, financial performance, and future 
+viability. 
+ Climate Scenario Analysis : Using different climate change scenarios (e.g., 1.5°C, 
+2°C, or higher warming) to assess how future climate changes may impact 
+business operations, including supply chains, infrastructure, and market 
+conditions. 
+Risk Management Process : 
+ Identifying and measuring potential risks (e.g., assessing exposure to extreme 
+weather events, regulatory changes, or market shifts). 
+ Developing strategies to manage those risks, including mitigation  (reducing 
+emissions) and adaptation  (adjusting to climate impacts). 
+ Incorporating climate-related risks into overall business risk management and 
+governance structures. 
+ 
+3.6 Vulnerability and Exposure to Climate Risks 
+Vulnerability  refers to the extent to which a company, asset, or region is susceptible to 
+climate risks. 
+ Example : A manufacturing plant in a flood-prone area is more vulnerable to 
+acute physical risks like floods. 
+Exposure  is the degree to which a company or asset is affected by climate risks. 
+ Example : A company that relies on fossil fuels for energy is highly exposed to 
+transition risks like carbon taxes and market shifts towards renewable energy. 
+Understanding Exposure and Vulnerability :  
+© 2025 Green Risk Education. All rights reserved   26  Companies need to evaluate both direct exposure  (e.g., factory located in a flood 
+zone) and indirect exposure  (e.g., relying on suppliers in climate-sensitive areas). 
+ 
+3.7 Stranded Assets and Their Implications 
+Stranded Assets  refer to investments or assets that have lost value due to changes in the 
+economy, technology, or regulations, especially as a result of the transition to a low-
+carbon economy. 
+ Example : Coal-fired power plants that are no longer economically viable due to 
+carbon taxes or market shifts to renewable energy. 
+Implications of Stranded Assets : 
+ Companies with high exposure to fossil fuel assets may face significant financial 
+losses as these assets become less valuable or obsolete. 
+ Transition risks can lead to asset devaluation , especially in industries tied to 
+high carbon emissions (e.g., coal, oil, and gas). 
+ 
+3.8 Climate Risk Opportunities 
+Transitioning to Low-Carbon Business Models : 
+ Companies that embrace the transition to a low-carbon economy may find new 
+business opportunities. For example, investing in renewable energy, sustainable 
+products, and energy-efficient technologies. 
+ Example : Companies involved in clean energy (solar, wind, hydrogen) are likely 
+to see growth as the demand for these technologies increases globally. 
+Resilient Infrastructure : 
+ Companies can invest in climate-resilient infrastructure, which can reduce long-
+term costs associated with damage from physical risks (e.g., building flood 
+defenses or upgrading energy-efficient buildings). 
+ Example : A company that builds energy-efficient buildings or invests in water-
+saving technologies can reduce costs and appeal to environmentally conscious 
+customers. 
+  
+© 2025 Green Risk Education. All rights reserved   27 3.9 Climate Risk Disclosure and Reporting 
+TCFD Recommendations : 
+ The Taskforce on Climate-related Financial Disclosures (TCFD)  recommends 
+that companies disclose how they are managing climate risks and opportunities, 
+focusing on four key areas: 
+o Governance : How boards and management oversee climate-related risks 
+and opportunities. 
+o Strategy : The potential impacts of climate-related risks on the company’s 
+business, strategy, and financial planning. 
+o Risk Management : How companies identify, assess, and manage climate-
+related risks. 
+o Metrics and Targets : Key performance indicators (KPIs) and targets used 
+to measure progress in managing climate risks. 
+Disclosure of Climate Risks : 
+ Accurate and transparent reporting is crucial for investors to assess climate-
+related risks and make informed decisions. 
+ Companies are increasingly expected to disclose Scope 1, Scope 2, and Scope 3 
+greenhouse gas emissions, as well as climate-related financial risks . 
+ 
+3.10 Addressing Uncertainty and Variability in Climate Risk Models 
+ Uncertainty : Climate change models contain inherent uncertainty due to 
+unknown future climate trajectories, making it difficult to predict specific 
+impacts with certainty. 
+ Variability : Differences in models due to varying assumptions, data quality, and 
+time horizons. 
+ Accuracy : While models provide insights into future risks, the accuracy of 
+predictions can vary depending on the timescale and geographical scale. 
+ 
+   
+© 2025 Green Risk Education. All rights reserved   28 CHAPTER 4: SUSTAINABILITY AND CLIMATE 
+POLICY, CULTURE, AND GOVERNANCE 
+ 
+4.1 Introduction to Climate and Sustainability Policy 
+Climate and Sustainability Policy  refers to the set of strategies, laws, regulations, and 
+guidelines that governments and organizations implement to address climate change 
+and promote sustainable development. These policies help guide actions at local, 
+national, and international levels to mitigate environmental impacts, promote social 
+equity, and foster economic stability. 
+ 
+4.2 The Evolution of International Climate Policy 
+Early Climate Policy : 
+ The concept of climate policy began to take shape in the late 20th century with 
+the recognition of climate change as a global issue. 
+ United Nations Framework Convention on Climate Change (UNFCCC)  (1992): 
+The first global framework addressing climate change, it set the stage for 
+subsequent international agreements. 
+Kyoto Protocol (1997) : 
+ The Kyoto Protocol  was the first legally binding international agreement aimed 
+at reducing greenhouse gas emissions. It committed industrialized countries to 
+reduce emissions by an average of 5% below 1990 levels between 2008 and 2012 . 
+ However, the protocol faced challenges, including the non-participation of the 
+United States and the reluctance of developing countries to take on binding 
+targets, which limited its effectiveness. 
+Copenhagen Accord (2009) : 
+ The Copenhagen Accord  aimed to establish a global agreement on emissions 
+reductions but ultimately did not lead to a legally binding treaty. It introduced 
+the goal of limiting global warming to below 2°C  above pre-industrial levels. 
+ Despite its shortcomings, it laid the groundwork for the Paris Agreement  by 
+involving both developed and developing nations.  
+© 2025 Green Risk Education. All rights reserved   29 Paris Agreement (2015) : 
+ The Paris Agreement  is a landmark international accord that seeks to limit global 
+temperature rise to well below 2°C , with an aspiration to limit the increase to 
+1.5°C above pre-industrial levels. 
+ Unlike the Kyoto Protocol, the Paris Agreement does not impose binding targets 
+but encourages countries to submit Nationally Determined Contributions 
+(NDCs)—national plans for reducing emissions and enhancing climate 
+resilience. 
+ The agreement also includes mechanisms for periodic review and increasing 
+ambition, with countries required to submit updated NDCs every five years. 
+ 
+4.3 National and Subnational Climate Policy 
+National Policy : 
+o National governments play a crucial role in creating climate policies that 
+align with international commitments like the Paris Agreement. These 
+policies typically include: 
+ Setting emissions reduction targets . 
+ Establishing carbon pricing  mechanisms such as carbon taxes or 
+emissions trading systems (ETS). 
+ Encouraging renewable energy  investments and transitioning away 
+from fossil fuels. 
+ Implementing adaptation strategies  to address climate impacts on 
+vulnerable regions. 
+Examples of National Climate Policies : 
+ European Union : The EU has set ambitious climate targets, aiming for 
+net-zero emissions by 2050  and a 55% reduction in emissions by 2030  
+(compared to 1990 levels). 
+ United States : Under the Biden administration, the U.S. has rejoined 
+the Paris Agreement  and set a goal of net-zero emissions by 2050 , 
+with a target to reduce emissions by 50% to 52% by 2030  compared to 
+2005 levels.  
+© 2025 Green Risk Education. All rights reserved   30  China: China, the world's largest emitter, has committed to achieving 
+carbon neutrality by 2060  and peaking emissions before 2030. 
+Subnational Policy : 
+ Subnational entities such as states, cities, and regions also play a significant role 
+in advancing climate policy, particularly when national governments are slow to 
+act or when regions are particularly vulnerable to climate impacts. 
+ Examples of Subnational Action : 
+o California : California has implemented aggressive climate policies, 
+including setting its own emissions standards, creating a cap-and-trade 
+program, and expanding renewable energy production. 
+o Regional Greenhouse Gas Initiative (RGGI) : A cooperative effort among 
+several northeastern U.S. states to cap carbon emissions from power 
+plants and trade emissions allowances. 
+ 
+4.4 Climate Policy and Economic Instruments 
+Carbon Pricing : 
+ Carbon Taxes : Taxing carbon emissions provides an economic incentive to 
+reduce emissions by making polluting activities more expensive. Revenues can 
+be used to fund clean energy projects or offset the economic burden on 
+consumers. 
+ Emissions Trading Systems (ETS) : An ETS sets a cap on total emissions and 
+allows companies to buy and sell emissions permits. It creates financial 
+incentives for companies to reduce emissions below their allocated limit. 
+ Example : The EU Emissions Trading System (EU ETS)  has been operational 
+since 2005, creating a market for carbon allowances and incentivizing industries 
+to reduce their emissions. 
+Green Finance : 
+ Green Bonds : Issued by governments, municipalities, and corporations to raise 
+funds for projects with environmental benefits, such as renewable energy 
+infrastructure, sustainable agriculture, or waste management.  
+© 2025 Green Risk Education. All rights reserved   31  Sustainable Investment Funds : These funds focus on investing in companies 
+with strong environmental, social, and governance (ESG) practices, contributing 
+to climate solutions and sustainable development. 
+Subsidies and Incentives : 
+ Governments use subsidies and incentives to encourage the adoption of clean 
+technologies and energy-efficient practices. This includes tax breaks for 
+renewable energy projects, subsidies for electric vehicles, and grants for green 
+innovation. 
+ 
+4.5 Corporate Governance and Climate Policy 
+Governance for Sustainability : 
+ Board Oversight : Boards of directors must oversee climate-related risks and 
+opportunities and ensure that companies are aligning their operations with 
+sustainability goals. Corporate governance frameworks are increasingly 
+including climate action as a key part of risk management. 
+Governance Mechanisms : 
+ Companies are increasingly expected to disclose their sustainability strategies, 
+climate-related risks, and progress toward emissions reduction targets. Many are 
+adopting frameworks like the Taskforce on Climate-related Financial 
+Disclosures (TCFD)  for reporting. 
+Corporate Social Responsibility (CSR) : 
+ CSR has evolved from a purely philanthropic focus to integrating environmental 
+sustainability and social equity into business operations. Many companies now 
+see sustainability as a core component of their value proposition and brand 
+identity. 
+ 
+4.6 The Role of Culture in Climate Action 
+Shifting Corporate Culture : 
+ Companies are fostering cultures that prioritize sustainability and environmental 
+responsibility. This shift often starts at the top, with leaders setting an example 
+by committing to sustainability goals.  
+© 2025 Green Risk Education. All rights reserved   32  Example : Companies like Patagonia  and Tesla have built their business models 
+around sustainability, integrating it deeply into their corporate cultures. 
+Public Engagement and Awareness : 
+ Public awareness of climate change and sustainability issues has surged in recent 
+years, driving demand for sustainable products and ethical business practices. 
+ Consumers, employees, and investors are increasingly seeking companies that 
+take proactive climate action, contributing to a larger cultural shift towards 
+sustainability. 
+Global Cooperation : 
+ Climate change is a global issue that requires collective action. International 
+organizations like the United Nations  (UN), World Bank , and International 
+Monetary Fund  (IMF) are playing key roles in coordinating and supporting 
+climate initiatives globally. 
+ Partnerships between governments, corporations, NGOs, and other stakeholders 
+are critical to advancing climate policy and achieving global sustainability 
+targets. 
+ 
+4.7 The Challenges and Limitations of Climate Policy 
+Political and Economic Challenges : 
+ Climate policy often faces resistance due to political polarization, economic 
+interests, and the short-term focus of electoral cycles. 
+ Industries that are heavily dependent on fossil fuels, like oil, gas, and coal, may 
+lobby against policies that threaten their business models, delaying necessary 
+transitions. 
+Global Equity and Fairness : 
+ A key challenge in international climate policy is addressing the differing 
+responsibilities and capacities of countries. Developed countries, which have 
+contributed the most to greenhouse gas emissions historically, are expected to 
+take the lead in emissions reduction, while developing countries argue that they 
+should have the flexibility to develop economically and may require financial 
+assistance to adopt climate-friendly technologies.  
+© 2025 Green Risk Education. All rights reserved   33 Technological and Financial Constraints : 
+ Transitioning to a low-carbon economy requires significant investments in 
+renewable energy, energy efficiency, and carbon capture technologies. Many 
+developing nations lack the financial resources to implement these solutions 
+without international aid or investment. 
+   
+© 2025 Green Risk Education. All rights reserved   34 CHAPTER 5: GREEN AND SUSTAINABLE 
+FINANCE: MARKETS AND INSTRUMENTS 
+ 
+5.1 Introduction to Green and Sustainable Finance 
+Green and Sustainable Finance  refers to financial investments that support projects, 
+technologies, and companies that contribute positively to environmental sustainability 
+and mitigate the impacts of climate change. The sector has seen rapid growth as both 
+investors and companies realize the financial and societal benefits of integrating 
+sustainability into investment decisions. 
+The rise of sustainable finance is driven by: 
+ Global Climate Goals : International agreements such as the Paris Agreement  
+and the UN Sustainable Development Goals (SDGs) , which provide 
+frameworks for climate action. 
+ Investor Demand : There is growing demand from investors for sustainable and 
+socially responsible investment opportunities. 
+ Risk Management : Understanding the long-term financial risks posed by climate 
+change, such as regulatory risk, physical risk, and reputational risk, has 
+encouraged investment in sustainable projects. 
+ Technological Advancements : Innovations in clean energy, circular economy 
+models, and sustainable technologies have provided attractive investment 
+opportunities. 
+ 
+5.2 Key Concepts in Green and Sustainable Finance 
+Sustainable Finance : 
+ Sustainable finance involves investment in sectors, projects, and companies that 
+have a positive environmental, social, and governance (ESG) impact . This can 
+include investments in renewable energy, sustainable agriculture, water 
+management, green buildings, and carbon-neutral technologies. 
+ The goal is to generate financial returns while promoting sustainable economic 
+growth, reducing inequalities, and contributing to climate mitigation and 
+adaptation.  
+© 2025 Green Risk Education. All rights reserved   35 Green Finance :  
+ Green finance specifically focuses on investments in projects and companies that 
+contribute to environmental sustainability, such as renewable energy, pollution 
+reduction, sustainable land use, and energy efficiency. 
+ Green bonds , green loans , and other financial instruments are used to raise 
+capital for green projects, ensuring that the funds are used for specific 
+environmental benefits. 
+Environmental, Social, and Governance (ESG) Criteria : 
+ ESG refers to the three central factors used to evaluate the sustainability and 
+ethical impact of an investment. These criteria help investors assess how a 
+company or investment may affect the environment, society, and the quality of 
+governance. 
+o Environmental : Includes how companies manage natural resources, 
+carbon emissions, waste management, and water use. 
+o Social: Concerns a company’s relationships with employees, suppliers, 
+customers, and the communities where it operates, focusing on social 
+equity, diversity, and human rights. 
+o Governance : Involves the company’s leadership, transparency, ethical 
+practices, and adherence to legal and regulatory standards. 
+ 
+5.3 Green and Sustainable Finance Instruments 
+Green Bonds : 
+ Definition : Green bonds are debt instruments used to raise capital for projects 
+that have environmental benefits. The proceeds from green bonds must be used 
+exclusively for green projects, such as renewable energy development, energy 
+efficiency improvements, or conservation efforts. 
+ Market Growth : The green bond market has grown significantly since its 
+inception in 2007, and many governments, financial institutions, and 
+corporations are now issuing green bonds. 
+ Example : The World Bank  and major banks like Goldman Sachs  and HSBC 
+have been issuing green bonds to fund climate-related projects.  
+© 2025 Green Risk Education. All rights reserved   36 Sustainability-Linked Bonds (SLBs) : 
+ Definition : Unlike green bonds, sustainability-linked bonds do not require the 
+proceeds to be spent on specific environmental or social projects. Instead, the 
+bond’s terms, such as interest rates, are tied to the issuer’s progress toward 
+achieving specific sustainability targets, such as reducing carbon emissions or 
+improving water usage efficiency. 
+ Example : A company might issue an SLB where the coupon rate decreases if the 
+company meets its sustainability targets, such as reducing greenhouse gas 
+emissions by a certain percentage within a set timeframe. 
+Green Loans : 
+ Definition : Similar to green bonds, green loans are provided to companies or 
+projects that are focused on environmentally sustainable initiatives. These loans 
+must meet specific environmental criteria, ensuring that the funds are used for 
+green projects. 
+ Example : A bank might issue a green loan to a renewable energy company to 
+finance the construction of a wind farm, with the loan terms being dependent on 
+the project’s environmental impact. 
+Sustainable Investment Funds : 
+ Definition : Sustainable investment funds focus on making investments in 
+companies, projects, and securities that align with ESG criteria. These funds are 
+managed to deliver financial returns while promoting environmental 
+sustainability, social responsibility, and good governance practices. 
+ Types: 
+o ESG Integration Funds : Funds that integrate ESG factors into their 
+investment decision-making process, evaluating both financial 
+performance and sustainability. 
+o Impact Funds : Funds that specifically aim to create positive 
+environmental or social outcomes, such as investments in clean energy, 
+education, or affordable healthcare. 
+Climate Bonds :  
+© 2025 Green Risk Education. All rights reserved   37  Definition : These are a subset of green bonds specifically issued to fund climate 
+change-related projects. They focus on projects that help reduce greenhouse gas 
+emissions, promote climate adaptation, and contribute to climate resilience. 
+ Example : Bonds issued to finance the development of climate-resilient 
+infrastructure or clean transportation systems. 
+ 
+5.4 The Role of Financial Institutions in Sustainable Finance 
+Banks and Financial Institutions : 
+ Financial institutions play a central role in green and sustainable finance by 
+providing the necessary capital for climate-related projects. They are increasingly 
+adopting ESG criteria into their lending and investment strategies. 
+ Examples : 
+o Green Banking : Banks are increasingly offering green financial products, 
+including green bonds, loans, and investment funds. They are also 
+transitioning their portfolios to align with low-carbon, sustainable 
+investment opportunities. 
+o Sustainable Insurance : Insurance companies are developing sustainable 
+insurance products that support renewable energy projects and climate 
+adaptation strategies. 
+Development Banks and Multilateral Financial Institutions : 
+ International institutions like the World Bank  and Asian Development Bank  
+provide funding for large-scale sustainable projects, particularly in developing 
+countries. They issue green bonds and fund climate projects that contribute to 
+the SDGs and climate resilience. 
+Impact of Financial Institutions : 
+ The adoption of sustainable finance by financial institutions is pivotal for the 
+global transition to a low-carbon economy. It creates incentives for businesses to 
+adopt sustainable practices and helps direct capital toward green technologies 
+and solutions. 
+ 
+  
+© 2025 Green Risk Education. All rights reserved   38 5.5 Regulatory Frameworks for Green and Sustainable Finance 
+The EU Green Deal and Sustainable Finance Action Plan : 
+ The European Union  has been a global leader in integrating sustainability into 
+financial markets. The EU Green Deal  aims to make Europe the first climate-
+neutral continent by 2050, with a comprehensive strategy for integrating 
+sustainability into financial markets. 
+ The EU Sustainable Finance Action Plan  includes initiatives like the EU 
+Taxonomy Regulation , which provides a framework to classify sustainable 
+activities, and disclosure requirements  for ESG risks and sustainability practices 
+for investors and companies. 
+The Green Bond Principles (GBP) : 
+ Definition : The GBP is a set of guidelines that provide a framework for issuing 
+green bonds. The principles emphasize transparency, disclosure, and 
+accountability, ensuring that green bonds are used exclusively for environmental 
+projects and that their impact is measurable. 
+Taskforce on Climate-related Financial Disclosures (TCFD) : 
+ The TCFD framework encourages companies to disclose climate-related risks 
+and opportunities, focusing on governance, strategy, risk management, and 
+metrics and targets. The TCFD guidelines are widely used by companies and 
+financial institutions to assess and report on climate-related financial risks. 
+Sustainable Finance Disclosure Regulation (SFDR) : 
+ SFDR mandates that financial institutions provide transparent and consistent 
+ESG disclosures. The regulation aims to ensure that investors can make informed 
+decisions by providing clear information about the sustainability of financial 
+products. 
+ 
+5.6 Challenges in Green and Sustainable Finance 
+Greenwashing : 
+ One of the major challenges in sustainable finance is greenwashing , where 
+companies or financial products falsely claim to be environmentally friendly to  
+© 2025 Green Risk Education. All rights reserved   39 attract investors. To combat this, regulatory frameworks like the EU Taxonomy 
+and the Green Bond Principles provide standards and transparency. 
+Lack of Standardization : 
+ Despite growing interest in sustainable finance, there is still a lack of universal 
+standards for what constitutes a "green" or "sustainable" investment. The absence 
+of consistent definitions can make it difficult for investors to assess the true 
+impact of their investments. 
+Capital Shortages : 
+ While there is growing demand for sustainable investments, there are still 
+insufficient funds directed towards low-carbon and climate-resilient projects. 
+Public sector support, including financial incentives and regulations, is needed to 
+mobilize private capital. 
+ 
+   
+© 2025 Green Risk Education. All rights reserved   40 CHAPTER 6: CLIMATE RISK MEASUREMENT 
+AND MANAGEMENT  
+ 
+6.1 Introduction to Climate Risk Measurement and Management 
+Climate Risk Measurement focuses on identifying and quantifying climate-related risks, 
+both physical and transition, to assess their potential financial impact on organizations. 
+This process is integral to understanding how climate change will influence an 
+organization’s assets, operations, and market environment. 
+Climate Risk Management involves integrating climate risks into existing risk 
+frameworks, using appropriate tools and methodologies to measure, mitigate, and 
+manage these risks. This helps businesses and financial institutions understand and 
+prepare for potential disruptions caused by climate change. 
+ 
+6.2 Types of Climate Risks (Also covered in Chapter 3) 
+Climate risks are broadly categorized into physical risks and transition risks: 
+1. Physical Risks: 
+o Acute Physical Risks: These are short-term risks caused by extreme 
+weather events like floods, storms, heatwaves, and wildfires. These can 
+result in immediate damage to infrastructure, assets, and operations. 
+o Chronic Physical Risks: These are long-term risks associated with gradual 
+shifts in climate patterns, such as rising sea levels, increased average 
+temperatures, and changing precipitation patterns. Over time, these 
+chronic risks can undermine agricultural productivity, water supply, and 
+infrastructure stability. 
+2. Transition Risks: 
+o These risks arise from the shift to a low-carbon economy, including 
+changes in policies, technologies, market behavior, and societal 
+preferences. These risks can lead to asset stranding (where certain assets 
+lose their value or become obsolete) and require companies to adapt to 
+new regulations and consumer demands.  
+© 2025 Green Risk Education. All rights reserved   41 o Key drivers of transition risks include stricter emissions regulations, the 
+introduction of carbon pricing, technological advancements, and shifts in 
+consumer preferences toward sustainable products and services. 
+ 
+6.3 Climate Risk Transmission Channels 
+Climate risks translate into financial risks through microeconomic and macroeconomic 
+transmission channels: 
+ Microeconomic Channels: At the company level, climate risks manifest as: 
+o Operational Risks: Direct impacts on assets and operations, such as facility 
+damage from extreme weather or business disruptions due to supply 
+chain interruptions. 
+o Credit Risks: Increased likelihood of default by companies in sectors 
+vulnerable to climate change, such as fossil fuels, agriculture, and real 
+estate. 
+o Liquidity Risks: Cash flow disruptions and increased costs due to physical 
+impacts of climate change or abrupt shifts in market demand. 
+o Market Risks: Changes in market dynamics due to regulatory 
+adjustments, new technologies, and evolving consumer preferences. The 
+value of assets may fluctuate as a result of these changes. 
+ Macroeconomic Channels: At the economy-wide level, climate risks can lead to: 
+o Shifts in Economic Activity: Climate change can lead to changes in 
+productivity, commodity prices, and labor market dynamics. For example, 
+extreme weather events can disrupt sectors like agriculture and tourism. 
+o Socioeconomic Impacts: Widespread climate impacts can cause migration, 
+shifts in consumer behavior, and reduced consumer spending, affecting 
+the broader economy. 
+o Financial System Stability: Aggregated risks from various sectors can lead 
+to systemic risks, affecting financial stability. 
+ 
+6.4 Data and Tools for Measuring Climate Risks  
+© 2025 Green Risk Education. All rights reserved   42 To measure climate risks effectively, various data sources and analytical tools are used: 
+1. Physical Risk Data: 
+o Climate Hazard Data: Available from governmental and non-profit 
+organizations, these datasets provide projections on sea-level rise, 
+wildfires, and other climate hazards. These data can be used to assess 
+exposure to physical risks. 
+o Specialist Consultancies and Commercial Data Providers: Companies like 
+MSCI and Carbon Delta offer risk analysis tools that combine climate data 
+with company-level information to estimate the financial impact of 
+physical risks on businesses. 
+2. Transition Risk Data: 
+o Emissions Data: The Greenhouse Gas (GHG) Protocol provides 
+comprehensive standards for measuring Scope 1, Scope 2, and Scope 3 
+emissions. These emissions data are critical for evaluating transition risks 
+related to regulatory changes. 
+o Carbon Intensity Metrics: These metrics assess the carbon footprint of 
+organizations, comparing emissions relative to financial performance 
+metrics (e.g., revenues or market value). 
+3. Analytical Tools: 
+o Climate Value at Risk (CVaR): CVaR estimates the potential financial 
+losses due to climate-related risks. It adapts traditional Value at Risk 
+(VaR) to account for both transition and physical risks. 
+o Scenario Analysis: This tool allows organizations to model different future 
+climate scenarios (e.g., a 2°C or 4°C world) and assess their potential 
+financial impact across various sectors and asset classes. 
+ 
+6.5 Integrating Climate Risks into Enterprise Risk Management (ERM) 
+Integrating climate risks into Enterprise Risk Management (ERM) frameworks is a key 
+step for organizations to effectively manage climate-related risks. The process involves: 
+1. Governance and Culture:  
+© 2025 Green Risk Education. All rights reserved   43 o Establishing clear governance structures for managing climate risks, with 
+oversight at the board level and dedicated staff responsible for risk 
+management.  
+o Promoting a risk-aware culture throughout the organization to ensure 
+climate risks are understood and managed at every level. 
+2. Strategy and Setting Objectives: 
+o Evaluating how climate risks and opportunities affect corporate strategy. 
+This can be done through SWOT analysis, impact mapping, and 
+materiality assessments to identify the most significant risks. 
+o Setting specific climate-related objectives, such as achieving net-zero 
+emissions or reducing carbon intensity, and aligning them with broader 
+corporate goals. 
+3. Performance Tracking and Measurement: 
+o Using metrics such as carbon intensity, emission reduction targets, and 
+stress testing to measure the effectiveness of climate risk management. 
+o Regularly reviewing risk management processes to ensure they remain 
+effective in the face of evolving climate risks. 
+4. Communication, Reporting, and Disclosure: 
+o Communicating climate risks to internal and external stakeholders, 
+including investors, employees, regulators, and the public. 
+o Disclosing climate-related financial risks following frameworks like TCFD 
+to ensure transparency and build trust among stakeholders. 
+ 
+6.6 Case Studies of Climate Risk Management 
+Case studies demonstrate the application of climate risk management practices in real-
+world scenarios: 
+ ING Bank: 
+o ING has integrated climate change risk into its risk-governance structures, 
+with dedicated boards and committees overseeing climate risk. The bank  
+© 2025 Green Risk Education. All rights reserved   44 uses a three-lines-of-defense model to manage risks, with regular internal 
+audits to ensure compliance. 
+o The bank assesses credit risk in sectors vulnerable to climate change, such 
+as fossil fuels, by using internal committees and external data providers to 
+evaluate climate risks at the portfolio level. 
+ Energy Sector: 
+o Companies in the energy sector, such as ExxonMobil, are using climate 
+scenario analysis to assess their exposure to both transition risks (e.g., 
+regulatory changes) and physical risks (e.g., extreme weather events). 
+These companies are also developing transition plans that align with 
+global climate goals, such as the Paris Agreement. 
+   
+© 2025 Green Risk Education. All rights reserved   45 CHAPTER 7: CLIMATE MODELS AND 
+SCENARIO ANALYSIS 
+ 
+7.1 Introduction to Climate Models and Scenario Analysis 
+ Climate Models are mathematical representations of the Earth's climate system 
+used to predict future climate conditions based on current and projected 
+emissions. These models incorporate physical processes, such as ocean currents, 
+atmospheric chemistry, and land use changes, to simulate climate dynamics over 
+time. 
+ Scenario Analysis is a tool used to explore different potential future climates 
+based on various assumptions about global emissions, policy actions, and 
+societal behavior. By analyzing a range of plausible scenarios, organizations can 
+evaluate the risks and opportunities associated with climate change. 
+ 
+7.2 Purpose of Climate Scenario Analysis 
+Risk Management: 
+ Scenario analysis helps organizations assess their exposure to climate risks—both 
+transition risks (related to policy, technology, and market changes) and physical 
+risks (due to climate-related events like floods, droughts, or temperature 
+increases). 
+Strategic Decision-Making:  
+ Organizations use scenario analysis to develop long-term strategies that align 
+with climate goals, helping them navigate uncertainties in future regulations, 
+technologies, and physical impacts of climate change. 
+Investor Communication:  
+ Scenario analysis also serves as a key tool for communicating climate-related 
+risks and resilience strategies to investors, regulators, and other stakeholders. 
+This is increasingly important as climate-related financial disclosures become 
+more stringent. 
+ 
+  
+© 2025 Green Risk Education. All rights reserved   46 7.3 Key Reference Scenarios and Models 
+IPCC Scenarios: 
+  The Intergovernmental Panel on Climate Change (IPCC) provides a range of 
+scenarios that describe different potential future climate outcomes based on 
+global emissions pathways. These scenarios, which include Representative 
+Concentration Pathways (RCPs), estimate various climate outcomes such as 
+temperature increases and sea level rise. 
+IEA Scenarios: The International Energy Agency (IEA) provides two core scenarios: 
+ Stated Policies Scenario (STEPS): Assumes existing policy measures continue, 
+tracking future emissions and energy demands. 
+ Sustainable Development Scenario (SDS): Reflects more ambitious climate 
+policies aiming for net-zero emissions by 2050, consistent with the Paris 
+Agreement’s 1.5°C goal. 
+NGFS Scenarios:  
+ The Network for Greening the Financial System (NGFS), comprising central 
+banks and financial supervisors, has developed climate scenarios to assess 
+financial risks related to climate change. These scenarios help financial 
+institutions evaluate the impact of climate-related factors on their operations. 
+ 
+7.4 Developing Climate Scenarios 
+ Scenario Selection: Organizations choose reference scenarios, such as those from 
+the IPCC or IEA, or develop custom scenarios that reflect their specific 
+circumstances and goals. Customization may be necessary for sector-specific or 
+regional analyses. 
+ Parameter Setting: Scenarios are based on key assumptions regarding variables 
+such as energy demand, economic growth, and policy shifts. These parameters 
+can be adjusted based on an organization’s strategic goals and anticipated future 
+developments. 
+ Scope and Methods: The scope of the scenario analysis should define which 
+sectors, regions, and timeframes are considered. Quantitative modeling, 
+qualitative analysis, or a combination of both can be used, depending on 
+available data and the organization’s objectives.  
+© 2025 Green Risk Education. All rights reserved   47  Data Availability: The quality and availability of data are crucial for the accuracy 
+of scenario analysis. Organizations must assess the data available for variables 
+like emissions, energy consumption, and economic indicators. In some cases, 
+assumptions or alternative data sources may need to be used. 
+ 
+7.5 Transition Risk Scenario Analysis 
+Integrated Assessment Models (IAMs):  
+ IAMs are used to simulate how societal and economic choices influence the 
+natural environment. These models evaluate the costs and benefits of various 
+climate policy actions and assess the interactions between different climate 
+strategies and economic systems. 
+Sector Decarbonization Pathways:  
+ Sector-specific decarbonization pathways, such as those from the IEA or Deep 
+Decarbonization Pathways Project, help organizations assess how specific sectors 
+(e.g., energy, transportation) can reduce emissions in line with global climate 
+goals. These pathways help evaluate the alignment of operations and portfolios 
+with the transition to a low-carbon economy. 
+Commercial Data Providers:  
+ Tools from commercial providers, such as Carbon Delta and Ortec Finance, offer 
+data and analysis on emissions trajectories and transition risks. These tools help 
+organizations conduct in-house assessments of their exposure to transition risks. 
+PACTA Methodology:  
+ The PACTA (Paris Agreement Capital Transition Assessment) methodology 
+helps financial institutions assess the alignment of their portfolios with climate 
+scenarios. By evaluating the carbon intensity of investments, PACTA identifies 
+transition risks and opportunities for alignment with climate targets. 
+ 
+7.6 Physical Risk Scenario Analysis 
+Physical Climate Models:  
+ These models simulate the Earth's climate system to forecast future physical 
+climate hazards like temperature changes, sea-level rise, and extreme weather  
+© 2025 Green Risk Education. All rights reserved   48 events. Physical models help organizations assess potential physical impacts on 
+assets and operations. 
+Facility-Level Analysis:  
+ Physical risk assessments often start at the facility level, considering how specific 
+processes, sites, and assets might be affected by climate-related hazards. This 
+includes evaluating vulnerabilities, exposures, and the adaptive capacity of 
+facilities. 
+Plausible Scenarios of Physical Impacts:  
+ Scenario analysis for physical risks involves developing plausible future 
+scenarios based on historical data and projections of physical hazards. These 
+scenarios help organizations understand potential risks and develop 
+preparedness and resilience strategies. 
+Commercial Data Providers:  
+ Companies may use services from commercial data providers that specialize in 
+physical risk assessments. These providers offer detailed insights into specific 
+regions, sectors, and assets, helping organizations evaluate their physical risk 
+exposure. 
+ 
+7.7 Application of Scenario Analysis Across Corporations 
+Financial Corporations:  
+ Financial institutions, including banks and investment firms, use scenario 
+analysis to assess the climate-related risks in their portfolios. Stress testing is a 
+common method used to examine how different climate scenarios affect the 
+value of financial assets. Regulators like the Bank of England are pushing for 
+climate stress tests as part of their regulatory framework. 
+Non-Financial Corporations:  
+ Non-financial companies use scenario analysis for strategic decision-making and 
+reporting. This analysis helps them understand how physical and transition risks 
+might affect their operations, supply chains, and investments. By aligning their 
+strategies with climate scenarios, companies can ensure that they remain resilient 
+in the face of climate-related disruptions.  
+© 2025 Green Risk Education. All rights reserved   49 Case Study - BHP Billiton 
+ BHP, a global mining company, uses scenario analysis to assess potential 
+commodity demand and price fluctuations under different climate scenarios. By 
+developing scenarios with varying levels of decarbonization, BHP evaluates how 
+changes in the global energy mix and policy could impact their business. 
+ 
+   
+© 2025 Green Risk Education. All rights reserved   50 CHAPTER 8: NET ZERO 
+ 
+8.1 Introduction to Net Zero 
+Net Zero refers to achieving a balance between the amount of greenhouse gases (GHGs) 
+emitted into the atmosphere and the amount removed from it. This can be achieved 
+through a combination of reducing emissions and increasing carbon removal, which 
+includes methods like carbon capture and storage (CCS) or nature-based solutions (e.g., 
+afforestation). 
+Relation to Global Climate Goals: 
+ The concept of net zero is a critical component of global climate targets, 
+particularly the Paris Agreement. This agreement aims to limit global warming 
+to well below 2°C, ideally 1.5°C, above pre-industrial levels. Reaching net-zero 
+emissions by the middle of the century is considered essential to meeting these 
+climate goals. 
+ The Intergovernmental Panel on Climate Change (IPCC) emphasizes that to limit 
+warming to 1.5°C, global emissions must peak by 2025, reduce by 43% by the 
+2030s, and reach net zero by the early 2050s. 
+ 
+8.2 The Role of Net Zero in Global Climate Goals 
+Scientific Basis: 
+ The relationship between GHG concentrations in the atmosphere and global 
+temperature rise is direct. To stabilize global temperatures and prevent further 
+environmental damage, cumulative emissions must be controlled, with any 
+residual emissions offset by removals. 
+Challenges in Achieving Net Zero: 
+ The 1.5°C target requires steep reductions in emissions, which is challenging and 
+requires transformational changes in energy systems, industries, transportation, 
+land use, and technologies. Meeting this target necessitates massive investments 
+in clean technologies and shifts in business and societal behavior. 
+ The required actions must begin now and intensify in the coming decades, with 
+near-term goals (e.g., 2030 targets) aimed at reducing emissions by 
+approximately 43%.  
+© 2025 Green Risk Education. All rights reserved   51  
+8.3 Key Alliances in the UN Race to Zero 
+The UN Race to Zero is a global campaign to rally leadership and support for a healthy, 
+resilient, zero-carbon recovery. It involves several key alliances across different sectors: 
+Public Sector Alliances: 
+ Cities Race to Zero: A coalition of cities committed to achieving net-zero 
+emissions. 
+ Under 2 Coalition: A group of sub-national governments that pledge to reach net 
+zero by 2050 or earlier. 
+Financial Sector Alliances: 
+ Glasgow Financial Alliance for Net Zero (GFANZ): This umbrella group includes 
+various financial sector alliances working together to help achieve net-zero 
+emissions. 
+ Net Zero Banking Alliance (NZBA): Banks collaborating to align their operations 
+and investments with net-zero goals. 
+ Net Zero Asset Managers Initiative: Mobilizes asset managers to ensure their 
+portfolios align with a net-zero future. 
+Insurance Sector: 
+ Net Zero Insurance Alliance: Aligning insurance portfolios with the 1.5°C target. 
+Corporate and Other Real Economy Actors: 
+ The Climate Pledge: A commitment by companies to achieve net-zero carbon 
+emissions by 2040. 
+ Certified B Corporation: Companies achieving high social and environmental 
+performance standards. 
+ 
+8.4 Key Attributes of Net-Zero Targets 
+Specific Commitments:  
+© 2025 Green Risk Education. All rights reserved   52  Companies and countries must commit to achieving net-zero emissions by a 
+target year, often 2050, ensuring that their emissions are balanced by removals or 
+offsets. 
+Comprehensive Approach: 
+ Net-zero targets should address all emissions across the value chain, including 
+Scope 1 (direct emissions), Scope 2 (indirect emissions from energy 
+consumption), and Scope 3 (indirect emissions across the value chain). 
+Long-Term and Sustained Effort: 
+ Achieving net zero is not an immediate goal but requires sustained, long-term 
+efforts, with significant investments in decarbonizing energy, transportation, and 
+industry. 
+Carbon Removal: 
+ While direct emissions reductions should be prioritized, carbon removal 
+technologies and solutions can help offset residual emissions. However, over-
+reliance on such solutions may undermine the credibility of net-zero targets. 
+ 
+8.5 Challenges in Navigating the Net-Zero Transition 
+Scale and Complexity: 
+ Achieving net zero requires a complete transformation of energy systems, 
+industrial processes, transportation, and consumer behaviors. Overcoming these 
+challenges involves significant technological, economic, and political barriers. 
+International Cooperation: 
+ Climate change is a global issue, and the transition requires international 
+collaboration. A just and equitable transition is crucial, ensuring that developing 
+countries and vulnerable communities have the support needed to achieve net-
+zero targets. 
+Financing the Transition: 
+ Significant financial investments are necessary to achieve net-zero targets. 
+Innovative financing mechanisms, including public-private partnerships and 
+carbon pricing, are needed to mobilize capital for clean technologies and 
+infrastructure.  
+© 2025 Green Risk Education. All rights reserved   53 Monitoring and Verification: 
+ Transparent monitoring, reporting, and verification (MRV) systems are essential 
+to track progress and ensure accountability in meeting net-zero targets. 
+ 
+8.6 Carbon Budgets and Emissions Trajectories 
+Carbon Budgets: 
+ A carbon budget refers to the total amount of CO ₂ that can be emitted while still 
+staying within a certain global temperature rise target (e.g., 1.5°C or 2°C). For 
+example, to limit warming to 1.5°C, the remaining carbon budget is 
+approximately 580 billion tonnes of CO ₂. 
+Emissions Trajectories: 
+ Emissions must decrease rapidly to stay within the carbon budget. For a 1.5°C 
+limit, emissions need to be reduced by 43% by 2030 and reach net-zero by 2050. 
+Similar reduction trajectories exist for the 2°C target, though the remaining 
+carbon budget is larger. 
+ 
+8.7 National and Subnational Net-Zero Target Strategies 
+National Targets: 
+ Countries set net-zero targets based on either territorial-based accounting 
+(considering emissions within their borders) or consumption-based accounting 
+(considering emissions from consumed goods). Most countries use territorial 
+accounting, though consumption-based methods are gaining attention. 
+Subnational Targets: 
+ Cities and regions play an essential role in net-zero goals. Many local 
+governments set ambitious targets, which include reducing emissions from 
+urban transport, buildings, and waste management. 
+ 
+8.8 Importance of Transition Plans  
+© 2025 Green Risk Education. All rights reserved   54 Transition Plans are essential for organizations to achieve net-zero targets. These plans 
+outline actions, timelines, and milestones necessary to reduce emissions and adapt 
+business practices to a low-carbon economy. 
+Key Components of Transition Plans: 
+ Foundation: Clear objectives and strategic priorities. 
+ Implementation Strategy: Actionable plans for emission reduction across all 
+sectors. 
+ Engagement Strategy: Involving stakeholders, including supply chain partners, 
+customers, and policymakers. 
+ Metrics & Targets: Quantitative measures to track progress and set interim goals. 
+ Governance: Oversight mechanisms to ensure accountability. 
+ 
+8.9 The Net-Zero Disclosure Landscape 
+Disclosure Frameworks: 
+ Several frameworks exist for companies to disclose their progress toward net-
+zero targets, including the Task Force on Climate-related Financial Disclosures 
+(TCFD), the Global Reporting Initiative (GRI), and the Sustainability Accounting 
+Standards Board (SASB). 
+Emerging Standards: 
+ The International Sustainability Standards Board (ISSB) and other regulatory 
+bodies, such as the UK and EU, are pushing for mandatory net-zero disclosures 
+to ensure transparency and consistency across markets.    
+© 2025 Green Risk Education. All rights reserved   55 CHAPTER 9: CLIMATE AND NATURE RISK 
+ASSESSMENT  
+ 
+9.1 Introduction to Climate and Nature Risk Assessment 
+ Climate Risk Assessment  focuses on understanding and evaluating the financial 
+implications of climate-related hazards, including both physical risks (e.g., 
+extreme weather events, rising sea levels) and transition risks (e.g., regulatory 
+changes, technological advancements). 
+ Nature Risk Assessment  extends beyond climate risks to include the 
+degradation of natural assets and biodiversity. It encompasses risks related to 
+habitat loss, ecosystem service disruptions, and biodiversity decline, all of which 
+can impact business operations and financial performance. 
+Both types of risks are interdependent and should be assessed together, given that climate 
+change can exacerbate nature risks and vice versa. 
+ 
+9.2 Climate Risk Measurement vs. Assessment 
+Climate Risk Measurement  involves quantifying risks using methodologies to identify 
+key climate risk drivers and translating them into financial metrics. It includes: 
+ Identifying climate drivers (e.g., temperature increases, extreme weather) and 
+their potential impacts on business operations and value. 
+ Using data and models to assess risks in terms of exposure and vulnerability. 
+Climate Risk Assessment  is a broader process that involves evaluating potential 
+hazards from climate-related events and trends. It focuses on: 
+ Understanding the likelihood and magnitude of impacts. 
+ Assessing both physical risks  (acute and chronic climate hazards) and transition 
+risks (e.g., policy changes, shifts in technology). 
+These two processes are critical for organizations to manage climate risks effectively and 
+to align with regulatory requirements, particularly in the context of increasing global 
+focus on climate-related disclosures. 
+  
+© 2025 Green Risk Education. All rights reserved   56 9.3 Major Frameworks and Protocols for Climate Risk 
+Task Force on Climate-related Financial Disclosures (TCFD) : 
+ TCFD provides guidelines for disclosing climate-related financial risks under 
+four key areas: governance, strategy, risk management, and metrics/targets. 
+ It emphasizes the importance of scenario analysis for understanding the 
+potential impacts of different climate pathways (e.g., 1.5°C, 2°C). 
+International Standards : 
+ ISO 14091 : Provides guidelines for assessing climate risks related to climate 
+impacts, vulnerability, and adaptation strategies. 
+ ISO/TS 14092 : Focuses on adaptation planning, especially for local governments 
+and communities, ensuring that vulnerability and impacts are assessed properly. 
+European Union : 
+ EU CSRD/ESRS : The European Sustainability Reporting Standards (ESRS) align 
+with TCFD recommendations, requiring companies to disclose information 
+related to climate and environmental risks in their reports. 
+United States SEC Rules : 
+ The SEC’s rules provide a framework for public companies to disclose climate-
+related risks, focusing initially on larger companies but gradually extending to 
+smaller entities. 
+ 
+9.4 Key Steps in Climate and Nature Risk Assessment 
+1. Risk Identification : 
+o Climate risks should be identified by evaluating physical and transition 
+hazards, such as flooding, heatwaves, and policy changes. 
+o Nature-related risks involve identifying dependencies on natural 
+resources, biodiversity, and ecosystem services, such as clean water, 
+pollination, and stable weather patterns. 
+2. Assessing Exposure and Vulnerability :  
+© 2025 Green Risk Education. All rights reserved   57 o Exposure refers to the extent to which assets or operations are subject to 
+climate hazards (e.g., a company’s factory located in a flood zone). 
+o Vulnerability refers to the susceptibility of assets to damage, depending 
+on factors like infrastructure resilience or reliance on natural resources. 
+3. Quantifying Financial Impacts : 
+o Use scenario analysis to model the financial impact of different climate 
+and nature risk scenarios, including direct and indirect impacts on 
+revenue, cost, and market demand. 
+o Consider the indirect financial impacts of nature risks, such as changes in 
+resource availability (e.g., water scarcity) or market disruptions due to 
+biodiversity loss. 
+ 
+9.5 Nature Risk and its Interdependencies with Climate Risk 
+Interdependence : 
+ Climate change directly impacts ecosystems, leading to nature-related risks such 
+as the destruction of natural habitats and biodiversity loss, which in turn can 
+exacerbate climate risks (e.g., loss of forests that serve as carbon sinks). 
+ Actions to mitigate climate change (e.g., renewable energy projects) can affect 
+nature (e.g., land use changes that disrupt local ecosystems). 
+Differences : 
+ Climate Risks : Primarily concern the direct impacts of climate change, including 
+extreme weather events, changing temperatures, and rising sea levels. 
+ Nature Risks : Broader in scope, encompassing all risks related to biodiversity 
+loss, ecosystem degradation, and depletion of natural resources that are crucial 
+for business operations and economic stability. 
+ 
+9.6 The TNFD Framework and LEAP Framework 
+TNFD Framework (Taskforce on Nature-related Financial Disclosures) : 
+ Governance : Establishing roles and responsibilities for managing nature-related 
+risks.  
+© 2025 Green Risk Education. All rights reserved   58  Strategy : Developing strategies to address nature risks, such as protecting 
+biodiversity and enhancing natural capital. 
+ Risk & Impact Management : Identifying, assessing, and mitigating nature-
+related risks. 
+ Metrics & Targets : Setting goals for nature preservation and measuring progress 
+towards these goals. 
+LEAP Framework (Nature Risk Framework) : 
+ Drivers: Understanding the underlying causes of environmental change, such as 
+climate change, pollution, and deforestation. 
+ Dependencies & Impacts : Assessing how businesses rely on nature and how 
+their activities impact ecosystems. 
+ Thresholds : Identifying critical points where environmental conditions may lead 
+to irreversible changes. 
+ Biodiversity Indicators : Using metrics to assess the health of biodiversity and 
+ecosystem services. 
+ 
+9.7 Water Risk Assessment 
+Water Risks : Assessing risks related to water availability, quality, and its implications 
+for business operations, particularly in industries that depend heavily on water (e.g., 
+agriculture, manufacturing). 
+Key Steps in Water Risk Assessment : 
+ Location and Physical Risks : Identifying water-related hazards, such as 
+droughts, flooding, or water pollution. 
+ Regulatory Risks : Understanding how regulations related to water use, water 
+rights, and wastewater treatment can affect business operations. 
+ Reputation Risks : Considering how water management practices can impact a 
+company’s reputation, particularly in water-scarce regions. 
+   
+© 2025 Green Risk Education. All rights reserved   59 CHAPTER 10: TRANSITION PLANNING & 
+CARBON REPORTING 
+ 
+10.1 Introduction to Transition Planning 
+Transition Planning  involves outlining and implementing a strategy to move a 
+company or organization from its current state to a more sustainable, low-carbon 
+future. This is particularly important for companies working towards net-zero targets 
+and managing climate-related risks and opportunities. 
+The Role of Transition Plans : 
+ Transition plans guide organizations in reducing their carbon emissions  while 
+adapting to future regulations, market demands, and technological innovations. 
+ These plans also help organizations mitigate risks associated with the transition 
+to a low-carbon economy, such as regulatory changes or shifts in consumer 
+preferences. 
+ 
+10.2 Drivers of Transition Plans 
+Regulation : 
+ Governments and regulators  play a key role in driving the development of 
+transition plans through policies and regulations aimed at reducing greenhouse 
+gas emissions and promoting climate action. For example, policies like carbon 
+pricing or emissions reduction targets push companies to create credible 
+transition plans. 
+ International bodies , such as the Network for Greening the Financial System 
+(NGFS), emphasize the importance of these plans to achieve climate goals, 
+maintain market integrity, and prevent greenwashing. 
+Investor Pressure : 
+ Many financial institutions , including investors and lenders, are increasingly 
+requiring companies to disclose their transition plans. This pressure stems from 
+the need for transparency in addressing climate-related risks and opportunities, 
+which is essential for making informed investment decisions.  
+© 2025 Green Risk Education. All rights reserved   60  Investor initiatives like Climate Action 100+  and Glasgow Financial Alliance 
+for Net Zero (GFANZ)  encourage companies to develop and disclose transition 
+plans. 
+Use Cases for Transition Plans : 
+ Transition plans are important for companies to set strategic direction and 
+coordinate actions toward a low-carbon future. 
+ They help investors assess risks and opportunities tied to climate transitions, 
+providing critical information for capital allocation and risk management. 
+ Policymakers and regulators can use these plans to understand broader 
+transition pathways and adjust policy frameworks accordingly. 
+ 
+10.3 Key Components of Transition Plans 
+A good transition plan generally consists of five core elements: 
+1. Foundation : 
+o Establishes the company’s overarching transition objectives and priorities. 
+This includes defining the key assumptions and the business model 
+implications related to the transition. 
+2. Implementation Strategy : 
+o Describes the specific actions, business activities, and changes needed to 
+meet the set transition objectives. It outlines the modifications in products, 
+services, policies, and business operations to align with climate goals. 
+3. Engagement Strategy : 
+o Focuses on influencing key stakeholders, such as suppliers, customers, 
+and policymakers. Companies engage with various actors in the value 
+chain to drive collective action toward reducing emissions. 
+4. Metrics & Targets : 
+o Establishes measurable targets and metrics to assess progress in the 
+transition. Common metrics include Scope 1, 2, and 3 emissions , 
+renewable energy adoption rates, and carbon intensity reductions.  
+© 2025 Green Risk Education. All rights reserved   61 o Specific interim targets should be set to ensure that long-term goals (e.g., 
+net-zero by 2050) are achievable. 
+5. Governance : 
+o Ensures accountability by integrating transition plans into the 
+organization’s governance framework. This includes defining roles and 
+responsibilities for overseeing and executing the plan, aligning incentives, 
+and ensuring board-level oversight. 
+ 
+10.4 Net-Zero Pathways and Interim Targets 
+Net-Zero Pathways : 
+ Achieving net-zero emissions involves reducing emissions to as close to zero as 
+possible, with any residual emissions offset through carbon removal or storage. 
+ Companies should focus on science-based near-term targets  that align with a 
+1.5°C pathway  to limit global warming. These targets should focus on immediate 
+reductions in emissions, with longer-term targets for achieving net-zero. 
+Interim Targets : 
+ Interim targets are critical for maintaining credibility and ensuring that 
+companies are on track to meet their long-term climate goals. 
+ These targets should be ambitious yet achievable, guiding companies through 
+gradual but significant emission reductions and ensuring that the final goal is 
+met. 
+ 
+10.5 Carbon Reporting and Disclosure 
+Carbon Reporting  is the process through which organizations disclose their carbon 
+emissions and related data. Key elements of carbon reporting include: 
+ Scope 1, 2, and 3 Emissions : 
+o Scope 1: Direct emissions from owned or controlled sources. 
+o Scope 2: Indirect emissions from the consumption of purchased electricity, 
+steam, or heating.  
+© 2025 Green Risk Education. All rights reserved   62 o Scope 3: Indirect emissions from the value chain, including suppliers and 
+customers. 
+Frameworks for Carbon Reporting : 
+ Task Force on Climate-related Financial Disclosures (TCFD) : This framework 
+helps companies disclose climate-related risks and opportunities, focusing on 
+governance, strategy, risk management, and metrics & targets. 
+ Greenhouse Gas (GHG) Protocol : The most widely used framework for 
+accounting and reporting GHG emissions, dividing emissions into Scope 1, 2, 
+and 3. 
+ Sustainability Accounting Standards Board (SASB) : Offers industry-specific 
+standards for reporting climate-related disclosures and ensuring that companies 
+address the most material issues. 
+International Standards : 
+ IFRS S1 and S2 Standards : These standards set out the requirements for 
+companies to disclose sustainability-related financial information, including 
+carbon emissions and transition plans. They align with global efforts to 
+standardize carbon reporting and enable comparability across sectors. 
+ 
+10.6 Best Practices for Carbon Reporting 
+ Transparency : 
+o Companies should disclose emissions data clearly, with explanations of 
+the methodologies used for calculation and any assumptions made. 
+ Consistency : 
+o Reporting should be consistent year-on-year, using standardized methods 
+to allow stakeholders to track progress and compare performance across 
+organizations. 
+ Third-Party Verification : 
+o It is recommended that emissions data be verified by independent third 
+parties to enhance credibility and trust in reported figures. 
+ Alignment with Global Climate Goals :  
+© 2025 Green Risk Education. All rights reserved   63 o Companies should ensure that their carbon reporting aligns with global 
+climate targets , such as the Paris Agreement  and other regional initiatives 
+like the EU Green Deal . 
+ 
+10.7 Emerging Trends in Carbon Reporting 
+Mandatory Carbon Reporting : 
+ Some jurisdictions, such as the UK, have made carbon reporting mandatory for 
+certain companies, and this trend is expected to expand globally. 
+Investor Pressure : 
+ Investors increasingly demand greater transparency on carbon reporting to 
+assess the climate risks associated with their portfolios. Initiatives such as 
+Climate Action 100+  and GFANZ are pushing for enhanced disclosures from 
+corporations.  
